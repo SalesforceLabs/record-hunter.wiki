@@ -1,5 +1,7 @@
-Once the installation is complete, you can add Record Hunter to a page and verify its functionality.  
-To do this, drag and drop the Record Hunter components onto any page. Follow the steps below to check the basic setup.
+Once the Record Hunter package is installed, you can add the components to a page and check how record search is performed.  
+Record Hunter uses multiple UI components that can be combined to build a custom search page.  
+In this Quick Start, you'll drag and drop the Record Hunter components onto a page to see how they work in action.
+As they say, "seeing is believing." Follow these steps to get started and check the basic functionality.
 
 **STEP 1. Create an Application Page**
 
