@@ -1,4 +1,4 @@
-# Overviews
+## Overviews
 Record Hunter is a robust Salesforce package developed to enhance the search and management of Salesforce records. It provides users with a highly customizable interface to quickly locate and interact with specific records, significantly improving operational efficiency.
 
 ## Key Features
