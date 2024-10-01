@@ -26,7 +26,7 @@ To do this, drag and drop the Record Hunter components onto any page. Follow the
 1. Click `Save` in the top-right corner.
 1. Return to the Record Hunter page by clicking the Back (Left Arrow) button.
 
-**STEP 3. Verify Functionality**
+**STEP 3. See it in Action**
 
 1. Click the `Search` button on `RHG - Action Buttons` component.
 1. The search will run, and opportunities will appear in `RHG - List` component.
