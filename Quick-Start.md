@@ -1,7 +1,7 @@
 Once the installation is complete, you can add Record Hunter to a page and verify its functionality.  
 To do this, drag and drop the Record Hunter components onto any page. Follow the steps below to check the basic setup.
 
-**1. Create an Application Page**
+**STEP 1. Create an Application Page**
 
 1. Click the gear icon in the top-right corner to open `Setup`.
 1. Go to `User Interface > Lightning App Builder`.
@@ -15,7 +15,7 @@ To do this, drag and drop the Record Hunter components onto any page. Follow the
 1. Click `Add Page to App`, then click `Next`.
 1. Return to the Setup screen by clicking the Back (Left Arrow) button in the top-left corner.
 
-**2. Add Components in the App Builder**
+**SETP 2. Add Components in the App Builder**
 
 1. Open the Lightning App (e.g., Sales) where you added the Record Hunter page from the App Menu in the top-left corner.
 1. Open the Record Hunter page from the tab list (refresh the page if it doesn’t appear).
@@ -26,7 +26,7 @@ To do this, drag and drop the Record Hunter components onto any page. Follow the
 1. Click `Save` in the top-right corner.
 1. Return to the Record Hunter page by clicking the Back (Left Arrow) button.
 
-**3. Verify Functionality**
+**STEP 3. Verify Functionality**
 
 1. Click the `Search` button on `RHG - Action Buttons` component.
 1. The search will run, and opportunities will appear in `RHG - List` component.
