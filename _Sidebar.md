@@ -1,6 +1,6 @@
 - [[Home]]
   - [[Installation Guide]]
-  - [[Quick Start Guide]]
+  - [[Getting Started]]
   - [[Component Breakdown]]
     - [[RHG - Search]]
     - [[RHG - Filter]]
