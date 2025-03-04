@@ -6,6 +6,7 @@
     - [[RHG - Filter]]
     - [[RHG - Action Buttons]]
     - [[RHG - List]]
+    - [[RHG - Map Filter]]
   - [[Execution Order]]
   - [[Advanced Configuration]]
   - [[FAQ & Troubleshooting]]
